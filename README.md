@@ -1,3 +1,4 @@
+# ShopEase
 # ShopEase - E-commerce Application
 
 A modern e-commerce application built with React, Node.js, and MongoDB featuring comprehensive user authentication and profile management.
